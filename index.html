@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كورس الفرونت-إند | Front-End Course</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="cs.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="bg-circle"></div><div class="bg-circle"></div><div class="bg-circle"></div><div class="bg-circle"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-code logo-icon"></i>
+                <h1>Front-End Course</h1>
+            </div>
+            <p class="subtitle">احجزني علشان غيرك عاوزنيي😉😂</p>
+        </header>
+
+        <div class="main-content">
+            <section class="card">
+                <h2 class="section-title"><i class="fas fa-user-check"></i> تسجيل الدخول</h2>
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label for="phone"><i class="fas fa-mobile-alt"></i> رقم الهاتف</label>
+                        <input type="text" id="phone" placeholder="أدخل رقم هاتفك المسجل" required>
+                        <small style="color: var(--text-light); margin-top: 5px; display: block;">
+اكتب رقمك يا حبيب قلبي من غير تجويد   زي كدا      01234567890                </small>
+                    </div>
+                    <button type="submit" class="btn">
+                        <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                    </button>
+                </form>
+
+                <div class="success-message" id="success-message">
+                    <i class="fas fa-check-circle"></i> تم تأكيد حجزك في كورس الفرونت-إند بنجاح!
+                </div>
+
+                <div class="error-message" id="error-message">
+                    <i class="fas fa-exclamation-circle"></i> <span id="error-text">رقم الهاتف غير مسجل</span>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title"><i class="fas fa-clipboard-list"></i> قواعد الكورس</h2>
+                <ul class="rules-list">
+                    <li><span class="rule-icon"><i class="fas fa-clock"></i></span><span>معاد السيشن الساعة 9 آخر معاد للدخول 9:15</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-user-slash"></i></span><span>عدم حضور 2 سيشن متتاليين يعني أنت خارج الكورس</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-tasks"></i></span><span>عدم تسليم التاسك مرتين متتاليتين يعني أنت خارج الكورس</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-users"></i></span><span>احترام زمايلك أهم من احترام instructor</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-smile-wink"></i></span><span>بس مش معني كدا متحترمنيش كدا هنزعل من بعض</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-chalkboard-teacher"></i></span><span>السيشن بيكون جزء منه شرح + جزء تطبيق + في اخر كل سيشن كويز</span></li>
+                    <li><span class="rule-icon"><i class="fas fa-graduation-cap"></i></span><span>بالتوفيق يا بشمهندسين</span></li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="student-info" id="student-info">
+            <h2 class="welcome-message"><i class="fas fa-laugh-beam"></i><span id="welcome-text">مرحباً، [اسم الطالب]!</span></h2>
+            <div class="info-grid">
+                <div class="info-item"><span class="info-label">الاسم:</span><span id="student-name">-</span></div>
+                <div class="info-item"><span class="info-label">رقم الهاتف:</span><span id="student-phone">-</span></div>
+                <div class="info-item"><span class="info-label">البريد الإلكتروني:</span><span id="student-email">-</span></div>
+                <div class="info-item">
+                    <span class="info-label">خبرة الفرونت-إند:</span><span id="student-experience">-</span>
+                    <div class="experience-bar"><div class="experience-fill" id="experience-fill"></div></div>
+                </div>
+            </div>
+            <div class="course-confirmation">
+                <h3 class="section-title"><i class="fas fa-check-double"></i> تأكيد الحجز</h3>
+                <p>تم تأكيد حجزك في كورس الفرونت-إند بنجاح. نتمنى لك رحلة تعلم ممتعة ومفيدة!</p>
+            </div>
+        </div>
+
+        <footer class="premium-footer">
+            <div class="footer-content">
+                <div class="signature">Designed © Developed by</div>
+                <div class="designer-name">Youssef Shaheen</div>
+            </div>
+        </footer>
+    </div>
+
+   <script src="JA.JS"></script>
+</body>
+</html>
